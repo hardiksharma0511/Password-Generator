@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#3498db;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.box{
+    width:420px;
+    background:rgba(0,0,0,0.15);
+    padding:18px;
+    border-radius:5px;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+#pass-box{
+    width:100%;
+    display:block;
+    background:#fff;
+    color:#333;
+    font-size:15px;
+    padding:14px 12px;
+    border-radius:3px;
+    margin-bottom:18px;
+    overflow:hidden;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:#fff;
+    margin:12px 0;
+    font-size:20px;
+}
+
+.left{
+    flex:1;
+}
+
+.right{
+    width:60px;
+    text-align:right;
+}
+
+input[type="number"]{
+    width:55px;
+    padding:2px;
+}
+
+input[type="checkbox"]{
+    cursor:pointer;
+    transform:scale(1.1);
+}
+
+#btn{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    border:none;
+    border-radius:4px;
+    background:#34495e;
+    color:#fff;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#btn:hover{
+    background:#2c3e50;
+}
+
+.label{
+    flex:1;
+    cursor:pointer;
+}
